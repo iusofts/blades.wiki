@@ -1,22 +1,17 @@
 ## Getting Started
 
-* [Getting Started with Kingfisher](#)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
-
-## Migration Guide
-
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [Getting Started with Blades](#)
+    * [Install Blades](#)
+    * [Cheat Sheet](#)
+* [API Reference](#)
 
 ## Communication
 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [FAQ](https://github.com/iusofts/blades/faq)
+* [Ask a question](http://stackoverflow.com/search?q=blades)
+* [Submit an issue](https://github.com/iusofts/blades/issues/new)
+* [Open a pull request](https://github.com/iusofts/blades/compare)
 
 ## Information
 
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [Change Log](https://github.com/iusofts/blades/master/CHANGELOG.md)

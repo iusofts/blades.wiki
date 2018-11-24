@@ -5,7 +5,7 @@
     * [架构](https://github.com/iusofts/blades/wiki/%E6%9E%B6%E6%9E%84)
 
 * 快速启动
-    * [引入依赖](#)
+    * [引入依赖](https://github.com/iusofts/blades/wiki/%E5%BC%95%E5%85%A5%E4%BE%9D%E8%B5%96)
     * 配置
        * [注入配置](#)
        * [注解配置](#)

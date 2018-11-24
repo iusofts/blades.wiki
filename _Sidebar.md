@@ -1,7 +1,7 @@
 ## 用户文档
 
 * 概述
-    * [背景](#)
+    * [背景](https://github.com/iusofts/blades/wiki/%E8%83%8C%E6%99%AF)
     * [架构](https://github.com/iusofts/blades/wiki/%E6%9E%B6%E6%9E%84)
 
 * 快速启动

@@ -1,4 +1,5 @@
-# Blades 文档 v1.0
+# Blades
+A simple Microservice Framework. Yours free.
 
 # Architecture
 ![architecture](http://blades.img.iusofts.com/architecture.png)

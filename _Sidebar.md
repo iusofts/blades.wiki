@@ -2,7 +2,7 @@
 
 * 概述
     * [背景](#)
-    * [架构](#)
+    * [架构](https://github.com/iusofts/blades/wiki/%E6%9E%B6%E6%9E%84)
 
 * 快速启动
     * [引入依赖](#)

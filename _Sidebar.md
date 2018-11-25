@@ -15,7 +15,7 @@
 ## 运维管理
 * [安装手册](#)
 * [运维手册](https://github.com/iusofts/blades/wiki/%E8%BF%90%E7%BB%B4%E6%89%8B%E5%86%8C)
-  * [服务列表](#)
+  * [服务列表](https://github.com/iusofts/blades/wiki/%E6%9C%8D%E5%8A%A1%E5%88%97%E8%A1%A8)
 
 ## 交流
 

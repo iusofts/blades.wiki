@@ -7,7 +7,7 @@
 * 快速启动
     * [引入依赖](https://github.com/iusofts/blades/wiki/%E5%BC%95%E5%85%A5%E4%BE%9D%E8%B5%96)
     * 配置
-       * [注入配置](https://github.com/iusofts/blades/wiki/%E6%B3%A8%E5%85%A5%E9%85%8D%E7%BD%AE)
+       * [添加配置](https://github.com/iusofts/blades/wiki/%E6%B7%BB%E5%8A%A0%E9%85%8D%E7%BD%AE)
        * [注解配置](https://github.com/iusofts/blades/wiki/%E6%B3%A8%E8%A7%A3%E9%85%8D%E7%BD%AE)
     * 示例
        * [服务提供](https://github.com/iusofts/blades/wiki/%E6%9C%8D%E5%8A%A1%E6%8F%90%E4%BE%9B)

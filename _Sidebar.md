@@ -10,6 +10,7 @@
        * [注入配置](https://github.com/iusofts/blades/wiki/%E6%B3%A8%E5%85%A5%E9%85%8D%E7%BD%AE)
        * [注解配置](https://github.com/iusofts/blades/wiki/%E6%B3%A8%E8%A7%A3%E9%85%8D%E7%BD%AE)
     * 示例
+       * [服务提供](https://github.com/iusofts/blades/wiki/%E6%9C%8D%E5%8A%A1%E6%8F%90%E4%BE%9B%E8%80%85)
        * [服务调用](https://github.com/iusofts/blades/wiki/%E6%9C%8D%E5%8A%A1%E8%B0%83%E7%94%A8)
 
 ## 运维管理

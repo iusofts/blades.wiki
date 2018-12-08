@@ -19,7 +19,7 @@
   * [服务列表](https://github.com/iusofts/blades/wiki/%E6%9C%8D%E5%8A%A1%E5%88%97%E8%A1%A8)
   * [服务列表](https://github.com/iusofts/blades/wiki/%E6%9C%8D%E5%8A%A1%E5%88%97%E8%A1%A8)
   * [应用列表](https://github.com/iusofts/blades/wiki/%E5%BA%94%E7%94%A8%E5%88%97%E8%A1%A8)
-  * [依赖关系]()
+  * [依赖关系](https://github.com/iusofts/blades/wiki/%E4%BE%9D%E8%B5%96%E5%85%B3%E7%B3%BB)
 
 ## 交流
 
